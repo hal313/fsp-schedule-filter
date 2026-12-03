@@ -1,5 +1,6 @@
+node_modules/
+package/
 .DS_Store
-*.zip
+.env
 *.crx
 *.pem
-node_modules/

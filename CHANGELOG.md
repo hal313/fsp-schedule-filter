@@ -6,6 +6,26 @@ All notable changes to this project are documented here. The format is based on
 
 ## [Unreleased]
 
+### Added
+
+- The options page shows the extension's version.
+- Toolbar and extension icons.
+- `npm run package` builds a reproducible ZIP for the Chrome Web Store in `package/`, and
+  `npm run deploy` uploads it (once the extension is in the store). Both scripts are shared with the
+  other extensions.
+- `npm run lint`: ESLint for `src/`, `ext/scripts/` and `test/` (`eslint.config.mjs`).
+- Tests for the package and deploy scripts, and checks that the versions match and every file the
+  manifest, popup and options page refer to exists.
+- `CLAUDE.md`, and the store listing's description and images in `store-assets/`.
+
+### Changed
+
+- **The extension now lives in the `src` folder**, laid out like Google Calendar Enhancements:
+  `src/manifest.json`, `src/scripts/`, `src/popup/`, `src/options/` and `src/images/`. If you load it
+  unpacked, remove it from `chrome://extensions` and **Load unpacked** the `src` folder instead of the
+  repository's. The extension ID doesn't change, so your rules are kept.
+- The popup and options page share `src/options/options.css`, built from `src/options/tailwind.css`.
+
 ## [1.2.0] - 2026-11-23
 
 ### Added

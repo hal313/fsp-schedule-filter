@@ -1,0 +1,29 @@
+See only the schedule rows you care about on Flight Schedule Pro. Show just the aircraft you fly, hide the ones you never book, and highlight your instructor, so the schedule fits on one screen.
+
+SHOW ONLY WHAT YOU NEED
+• Show only some aircraft, instructors or resources. Each kind is separate, so limiting aircraft leaves every instructor showing.
+• An "Any" rule limits every kind of row at once.
+• A row you asked to show always shows, even if a hide rule matches it too.
+
+HIDE THE REST
+• Hide rows by name: aircraft that are down for maintenance, ground-only instructors, iPads and other resources.
+• Hidden rows fold away cleanly, with no gaps in the schedule.
+
+HIGHLIGHT WHAT MATTERS
+• Colour the rows you care about, in any colour, across the name column and the whole timeline.
+
+SIMPLE RULES, OR POWERFUL ONES
+• Rules match part of a row's name, ignoring case: "172" finds every 172, "Smith" finds that instructor.
+• Aircraft rules match the tail number and the aircraft type together, such as N12345 Cessna Skyhawk 172M.
+• Turn on regular expressions for full control, such as every 172 except one.
+• Names on the schedule are suggested as you type.
+
+YOUR RULES, EVERYWHERE
+• Rules sync through Chrome to every computer you're signed in to, and update open schedule tabs straight away.
+• Export your rules to a file and import them again.
+• One switch turns all filtering off when you need the full schedule.
+
+PRIVATE BY DESIGN
+The extension only runs on the Flight Schedule Pro schedule, has no servers and makes no network requests. Your rules stay in your browser and travel only through your own Chrome sync.
+
+FSP Schedule Filter is an independent extension. It isn't made or endorsed by Flight Schedule Pro.
