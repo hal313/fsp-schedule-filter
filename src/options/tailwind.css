@@ -1,7 +1,9 @@
-/* Tailwind source for the popup and options page. Build with `npm run build:css`. */
+/* Tailwind source for the popup and options page; both load the built options.css. Build it with `npm run build:css`. */
 @import "tailwindcss" source(none);
-@source "../popup";
-@source "../options";
+@source "../popup/popup.html";
+@source "../popup/popup.js";
+@source "./options.html";
+@source "./options.js";
 
 @layer base {
   code {

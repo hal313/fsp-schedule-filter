@@ -13,6 +13,7 @@ function flash(text, ok = true) {
 }
 
 async function init() {
+  document.getElementById('version').textContent = `Version ${chrome.runtime.getManifest().version}`;
   const options = await chrome.storage.sync.get(OPTION_DEFAULTS);
   for (const [key, value] of Object.entries(options)) {
     const input = document.getElementById(key);

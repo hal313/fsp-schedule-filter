@@ -41,7 +41,7 @@
       let re = null;
       try {
         re = new RegExp(text, 'i');
-      } catch {}
+      } catch { /* an invalid expression matches nothing */ }
       regexCache.set(text, re);
     }
     return regexCache.get(text);

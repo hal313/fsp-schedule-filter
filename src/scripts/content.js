@@ -1,5 +1,5 @@
 // Isolated-world bridge: reads settings from chrome.storage, forwards them to
-// the MAIN-world script (src/page.js), and answers popup requests.
+// the MAIN-world script (scripts/page.js), and answers popup requests.
 (() => {
   const SRC_PAGE = 'fsp-filter:page';
   const SRC_EXT = 'fsp-filter:ext';
